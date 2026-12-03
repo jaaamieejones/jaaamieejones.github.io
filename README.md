@@ -4,7 +4,7 @@
 
 Overkill ranks 52 weapon setups at 91 bosses for a maxed main with all BIS gear, and shows the winning weapon and the full gear setup for each boss. It runs the OSRS Wiki DPS calculator's own engine in your browser, so changing boosts, slayer task or defence reductions recalculates every ranking live.
 
-**Open it:** https://jaaamieejones.github.io/Overkill/
+**Open it:** https://jaaamieejones.github.io/
 
 ## What's in it
 
